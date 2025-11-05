@@ -1,4 +1,6 @@
-{
+import 'dotenv/config'
+
+export default {
   "expo": {
     "name": "AppVuelos",
     "slug": "AppVuelos",
@@ -24,6 +26,16 @@
     "web": {
       "output": "static",
       "favicon": "./assets/images/favicon.png"
+
+    },
+
+    "extra": {
+      apiKey: "AIzaSyB7wLXiZTs8MhC0TSzhDZ9MN8_-RtrTSok",
+      authDomain: "appvuelos-792c1.firebaseapp.com",
+      projectId: "appvuelos-792c1",
+      storageBucket: "appvuelos-792c1.appspot.com",
+      messagingSenderId: "395510481715",
+      appId: "1:395510481715:web:909df40b0c118ddb1ef446"
     },
     "plugins": [
       "expo-router",
